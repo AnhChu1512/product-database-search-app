@@ -1,0 +1,92 @@
+{
+    "product_code": {
+        "required": false,
+        "aliases": [
+            "product code",
+            "item code",
+            "sku",
+            "material code"
+        ]
+    },
+    "name": {
+        "required": false,
+        "aliases": [
+            "product name",
+            "item name",
+            "name",
+            "product title"
+        ]
+    },
+    "description": {
+        "required": false,
+        "aliases": [
+            "description",
+            "product description",
+            "item description",
+            "long description"
+        ]
+    },
+    "part_number": {
+        "required": false,
+        "aliases": [
+            "part number",
+            "part no.",
+            "manufacturer part number",
+            "model number"
+        ]
+    },
+    "oem": {
+        "required": false,
+        "aliases": [
+            "manufacturer",
+            "oem",
+            "brand",
+            "manufacturer name"
+        ]
+    },
+    "unit": {
+        "required": false,
+        "aliases": [
+            "unit",
+            "unit of measure",
+            "uom",
+            "measurement unit"
+        ]
+    },
+    "supplier": {
+        "required": false,
+        "aliases": [
+            "supplier",
+            "vendor",
+            "supplier name",
+            "vendor name"
+        ]
+    },
+    "price": {
+        "required": false,
+        "aliases": [
+            "price",
+            "unit price",
+            "unit cost",
+            "purchase price"
+        ]
+    },
+    "currency": {
+        "required": false,
+        "aliases": [
+            "currency",
+            "currency code",
+            "price currency",
+            "billing currency"
+        ]
+    },
+    "origin": {
+        "required": false,
+        "aliases": [
+            "country of origin",
+            "origin",
+            "made in",
+            "manufacturing country"
+        ]
+    }
+}

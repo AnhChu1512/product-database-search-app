@@ -1,0 +1,76 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs
+logs/
+*.log
+
+# PyInstaller / build output
+build/
+dist/
+*.spec
+
+# Test/cache files
+.pytest_cache/
+
+# IDE files
+.vscode/
+
+# Temporary Office files
+~$*.xlsx
+~$*.xls
+~$*.docx
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# SQLite database
+*.sqlite3
+*.db
+*.sqlite3-wal
+*.sqlite3-shm
+*.sqlite3-journal
+
+# Runtime files
+data/database/
+config/settings.json
+
+# Packaged/test builds
+DatabaseAppTest/
+ProductDatabaseApp.zip
+DatabaseAppTest.zip
+DatabaseAppTest*.zip
+
+# Generated application releases
+*.zip
+
+# Internal audit exports
+audit_exports/
+
+# Runtime and source data
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.db
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+
+# Private configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+!sample_data/
+!sample_data/*.xlsx
