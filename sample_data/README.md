@@ -26,27 +26,6 @@ All rows are synthetic and intentionally generated for demonstration. No origina
 - Four alias options for every mapped field are exercised in workbook 02, once per sheet.
 - Some product codes intentionally recur across files to test product deduplication/multiple sources.
 
-## Usage
-
-1. Replace your private `app/resources/excel_formats.json` with the supplied sanitized JSON.
-2. Copy the five `.xlsx` files into a directory named `sample_data` in your repo.
-3. Launch the app and select **only** that sample_data directory; the app's folder sync considers selected folder authoritative and can delete previously indexed data from an existing database. Use a fresh profile/database for demonstrations.
-4. Run database update; try exact product-code search, name searches, part numbers, misspelled names, and unresolved results.
-5. To test incremental import, modify a copy of one sample file, re-run update, and inspect the changed-file count.
-
-**Not included:** Actual legacy binary `.xls` files, genuine corrupted/encrypted workbooks, or malicious XLSX packages. These are specialized fault-injection tests and should not be conflated with ordinary demo data. Hidden-sheet filtering also requires an extra dedicated test workbook; these samples do not claim full coverage.
-
-## Git tracking note
-
-If your portfolio `.gitignore` contains `*.xlsx` or `*.csv`, add the following exceptions **after** those ignore rules to allow these approved synthetic workbooks to be committed:
-
-```gitignore
-!sample_data/
-!sample_data/*.xlsx
-```
-
-Only the generated Excel workbooks should be committed. Do not add any actual company Excel files or CSV diagnostic exports.
-
 ## Data coverage limitations
 
 These workbooks test representative import and alias behaviors, not every possible input combination or a complete regression suite. In particular, legacy binary `.xls` conversion, encrypted/corrupted workbooks, hidden-sheet filtering, and update/delete synchronization need separate tests. A full correctness claim also requires running the importer and checking record counts against expectations.
