@@ -283,6 +283,8 @@ The demonstration data is generated synthetically and is not representative of a
 
 **Chu Ba Anh**
 
-BSc Business Analytics — University of Amsterdam
+BSc Business Analytics - University of Amsterdam
 
 GitHub: [AnhChu1512](https://github.com/AnhChu1512)
+Email: chubaanh102@gmail.com
+
